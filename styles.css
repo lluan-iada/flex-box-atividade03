@@ -1,0 +1,35 @@
+.container {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: green;
+      color: orange;
+    }
+
+    .cabecalho {
+      background-color: #ffffff;
+    text-align: center;
+    }
+
+    .titulo {
+        font-weight: bold;
+        font-size: 32px;
+      color: black;
+    }
+
+    .subtitulo {
+      color: rgba(255, 0, 0, 0.874);
+    }
+
+    .conteudo {
+      background-color: peru;
+      color: red;
+    }
+
+    .conteudo h1 {
+      color: #040304 ;
+    font-size: 35px;
+    }
+    @media (max-width: 480px) {
+    .container{
+    background-color: #ADD8E6;
+    }}
